@@ -32,7 +32,7 @@ jobs:
           dotnet-version: |
             10.0
       - name: Publish Hot Fix
-        uses: DEFRA/cdp-build-action/build-hotfix@dfb527d1bca7591fbbfd32ac007557745e888cf2 #v1.3.0
+        uses: DEFRA/cdp-build-action/build-hotfix@e48f64a5c90fe53773bce0bd5d8195fbd19aae95 #v1.7.0
         with:
           github-token: ${{ secrets.GITHUB_TOKEN }}
           build-secrets: |
