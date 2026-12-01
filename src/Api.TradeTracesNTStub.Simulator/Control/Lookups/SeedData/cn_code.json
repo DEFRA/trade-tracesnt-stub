@@ -13,8 +13,8 @@
       }
     ]
   },
-  "0102": {
     "name": "Live bovine animals",
+  "0102": {
     "chedTypes": ["A"],
     "names": [
       {
@@ -291,7 +291,7 @@
   },
   "03019110": {
     "name": "Trout",
-    "chedTypes": ["A"],
+    "chedTypes": ["P"],
     "names": [
       {
         "value": "FISH AND CRUSTACEANS, MOLLUSCS AND OTHER AQUATIC INVERTEBRATES",
