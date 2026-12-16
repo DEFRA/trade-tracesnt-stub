@@ -1,6 +1,10 @@
 ﻿<Project Sdk="Microsoft.NET.Sdk">
 
   <PropertyGroup>
+    <TargetFramework>net11.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <IsPackable>false</IsPackable>
     <OutputType>Exe</OutputType>
     <RootNamespace>TradeTracesNTStub.IntegrationTests</RootNamespace>
   </PropertyGroup>
@@ -27,9 +31,9 @@
          (CVE-2026-84008 and others). Projects on the ASP.NET framework get the patched one from it;
          this one isn't. Drop once a CoreWCF release references a patched version. -->
     <PackageReference Include="Microsoft.AspNetCore.WebUtilities" Version="2.3.14" />
-    <PackageReference Include="Defra.Trade.Gateway.TracesNT" Version="0.3.0" />
+    <PackageReference Include="Defra.Trade.Gateway.TracesNT" Version="0.4.0-pr-109.460" />
     <PackageReference Include="AwesomeAssertions" Version="9.4.0" />
-    <PackageReference Include="Microsoft.AspNetCore.Mvc.Testing" Version="10.0.3" />
+    <PackageReference Include="Microsoft.AspNetCore.Mvc.Testing" Version="11.0.1" />
     <PackageReference Include="Microsoft.NET.Test.Sdk" Version="18.3.0" />
     <PackageReference Include="NSubstitute" Version="5.3.0" />
     <PackageReference Include="Verify.XunitV3" Version="31.14.0" />
