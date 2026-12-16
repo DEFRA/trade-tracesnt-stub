@@ -1,6 +1,9 @@
 ﻿<Project Sdk="Microsoft.NET.Sdk">
 
   <PropertyGroup>
+    <TargetFramework>net11.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
     <IsPackable>false</IsPackable>
   </PropertyGroup>
 
@@ -17,9 +20,9 @@
     <!-- CoreWCF 1.9.2 and WireMock.Net 2.4.0, through the simulator and the mock, bring in 2.3.10, which
          has a published advisory (CVE-2026-118750, fixed in 2.3.14). Projects on the ASP.NET framework
          get the patched one from it; this one isn't. Drop once both reference a patched version. -->
-    <PackageReference Include="Microsoft.AspNetCore.WebUtilities" Version="2.3.14" />
+    <PackageReference Include="Microsoft.AspNetCore.WebUtilities" Version="11.0.1" />
     <PackageReference Include="Microsoft.NET.Test.Sdk" Version="18.0.1" />
-    <PackageReference Include="Microsoft.AspNetCore.Mvc.Testing" Version="10.0.13" />
+    <PackageReference Include="Microsoft.AspNetCore.Mvc.Testing" Version="11.0.1" />
     <PackageReference Include="AwesomeAssertions" Version="9.4.0" />
     <!-- A real mongod per test run, so the Mongo stores are tested without Docker. -->
     <PackageReference Include="EphemeralMongo" Version="3.2.0" />
